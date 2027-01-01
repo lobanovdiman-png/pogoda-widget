@@ -1,0 +1,16 @@
+# Local signing material (never commit the keystore or its password)
+keystore.jks
+.keystore-pass
+*.jks
+*.keystore
+*.p12
+
+# Build output
+build/
+*.apk
+*.idsig
+
+# Local logs and system files
+logs/
+*.log
+.DS_Store

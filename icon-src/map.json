@@ -1,0 +1,17 @@
+{
+  "ic_w_clear_day": "clear-day",
+  "ic_w_clear_night": "clear-night",
+  "ic_w_partly_day": "partly-cloudy-day",
+  "ic_w_partly_night": "partly-cloudy-night",
+  "ic_w_cloudy": "cloudy",
+  "ic_w_overcast": "overcast",
+  "ic_w_rain": "rain",
+  "ic_w_drizzle": "drizzle",
+  "ic_w_snow": "snow",
+  "ic_w_sleet": "sleet",
+  "ic_w_fog_day": "fog-day",
+  "ic_w_fog_night": "fog-night",
+  "ic_w_thunder_day": "thunderstorms-day",
+  "ic_w_thunder_night": "thunderstorms-night",
+  "ic_w_hail": "hail"
+}

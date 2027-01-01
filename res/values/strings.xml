@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Погода из Яндекса</string>
+    <string name="title">Погода из Яндекса</string>
+    <string name="subtitle">Виджет для главного экрана · Самара</string>
+    <string name="intro">Штатный виджет Samsung не позволяет выбрать источник прогноза, поэтому это отдельный виджет-замена. Он показывает те же данные, что и страница yandex.ru/pogoda.</string>
+    <string name="widget_full_label">Погода 4×2</string>
+    <string name="widget_compact_label">Погода 4×1</string>
+    <string name="widget_full_desc">Текущая погода, сегодня, завтра и 5 часов вперёд</string>
+    <string name="widget_compact_desc">Текущая погода и диапазон на сегодня</string>
+    <string name="refresh">Обновить</string>
+    <string name="add_widget_full">Добавить виджет 4×2</string>
+    <string name="add_widget_compact">Добавить компактный виджет 4×1</string>
+    <string name="refresh_weather">Обновить погоду</string>
+    <string name="open_yandex">Открыть Яндекс Погоду</string>
+    <string name="source_note">Данные: yandex.ru/pogoda/ru/samara · обновление в фоне раз в 30 минут и по кнопке ↻ на виджете</string>
+    <string name="background_allowed">Фоновое обновление разрешено</string>
+    <string name="background_limited">Фоновое обновление ограничено системой. Разрешите приложению работать в фоне, иначе виджет будет обновляться только при открытии приложения.</string>
+    <string name="background_button">Разрешить фоновое обновление</string>
+    <string name="background_settings_failed">Не удалось открыть настройки батареи</string>
+    <string name="instructions">Как добавить вручную: зажмите свободное место на главном экране → «Виджеты» → «Погода из Яндекса» → перетащите «Погода 4×2» или «Погода 4×1». После этого удалите старый виджет погоды с главного экрана.</string>
+    <string name="disclaimer">Виджет неофициальный и берёт данные с публичной страницы Яндекс Погоды для Самары (53.2076, 50.1771). Если Яндекс изменит разметку страницы, обновление может временно перестать работать. Иконки погоды: Meteocons (Bas Milius, лицензия MIT).</string>
+    <string name="pin_unsupported">Лаунчер не поддерживает автоматическое добавление. Зажмите главный экран → «Виджеты» → «Погода из Яндекса» и перетащите нужный виджет.</string>
+</resources>
