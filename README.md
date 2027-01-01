@@ -58,6 +58,8 @@ Meteocons (Bas Milius, MIT).
 
 ## Установка
 
+Готовый APK: [Releases](https://github.com/lobanovdiman-png/pogoda-widget/releases).
+
 В репозитории лежат только исходники. APK собирается командой `./build.sh`
 в `build/Pogoda-Yandex.apk`; на телефоне автора готовая сборка также лежит по
 пути `/sdcard/Download/DSH-Go/Pogoda-Yandex/Pogoda-Yandex.apk` (в репозиторий
